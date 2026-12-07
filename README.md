@@ -1,52 +1,196 @@
-# Dieu Merci Niyonkuru
+# Hi, I'm Dieu Merci Niyonkuru 👋
 
-Full stack and mobile software engineer based in Kigali, Rwanda. I build and ship web and mobile systems for companies and the public sector with Flutter, Django, Node.js and React, and I design authentication, access control and server hardening in from the start.
+### Software Engineer | Full-Stack Developer | Mobile Application Engineer
 
-Open to remote and hybrid engineering roles.
+I'm a passionate Software Engineer from Rwanda with a strong interest in building innovative, scalable, and impactful technology solutions. I enjoy transforming ideas into practical applications, solving real-world problems through technology, and continuously exploring emerging technologies.
 
-[LinkedIn](https://linkedin.com/in/dieu-merci-niyonkuru-7725b1363) | [Email](mailto:dieumercin21@gmail.com) | [X](https://x.com/dieumercin21)
+My journey in technology is driven by curiosity, continuous learning, and a commitment to developing software that makes a meaningful difference.
 
-## Background
+I specialize in full-stack and mobile application development, with experience working across frontend development, backend engineering, database management, API integration, and modern software architectures.
 
-- Mobile App Developer, Progemere / ITEC Ltd: production Flutter apps for enterprise and public-sector clients
-- Founder and CEO, Remote Team Manager 
-- Advanced Diploma (A1) in Information Technology, RP IPRC Tumba College, 2024 to present
-- Currently deepening security, Kubernetes and backend architecture
+I believe great software is not just about writing code; it's about understanding problems, designing effective solutions, and delivering experiences that create value.
 
-## Selected work
+---
 
-- **[IMBONIX](https://imbonix-nisr-hackathon-2026.vercel.app/)** ([source](https://github.com/dieumerci-niyonkuru/imbonix-nisr-hackathon-2026)): open-source evidence platform for financial inclusion and poverty reduction in Rwanda, built for the NISR 2026 Big Data Hackathon. It combines 67 indicators from 14 NISR and partner publications for all 30 districts and 416 sectors, with district maps, rule-based policy priorities, an intervention planner, an explainable vulnerability model, a data-grounded assistant and a JSON API. Every figure cites its source table, and scripts rebuild the data from published files. Independent, not an official NISR product.
-- **[Remote Teams Co](https://remote-teams-co.netlify.app)**: multi-tenant team-management platform with Kanban boards, 4-tier RBAC, JWT authentication, a trilingual UI (EN, FR, RW) and 70+ automated tests. Django, DRF, React, PostgreSQL, Docker.
-- **ITEC Parking**: parking management app on a live production API, with lot selection, activity history and PDF receipts. OTP authentication, OAuth sign-in (Google, Facebook, Apple) and an API secret audit with rotation. Flutter, Dart.
-- **G.S. Murama SMS**: school management system with 90+ tables, 150+ foreign keys, role-based dashboards for nine user roles and channel-based messaging. MySQL, Node.js, Express.
-- **Unity Platform**: fintech platform connecting diaspora investors with Rwandan MSMEs, designed around the national payment-services regulatory framework, with KYC-aware flows and encrypted transactions.
-- **ACT and EACC websites**: institutional sites for Africa College of Theology and East African Christian College, with faculty directories, student council pages and mega-menu navigation. PHP, JavaScript, MySQL.
+## 🚀 About Me
 
-## Stack
+- 🎓 Advanced Diploma student in Information Technology at Rwanda Polytechnic – Tumba College.
+- 💻 Focused on Software Engineering, Full-Stack Development, and Mobile Application Engineering.
+- 🌍 Represented Rwanda and Africa at the Huawei ICT Competition Global Final in Shenzhen, China.
+- 🏆 Huawei ICT Competition 2025–2026 Global Final – Second Prize.
+- 🌱 Continuously exploring Artificial Intelligence, Machine Learning, Cloud Computing, and Data Science.
+- 🔭 Building technology solutions that address real-world challenges.
+- 🤝 Interested in international collaboration, open-source contributions, and innovative technology projects.
+- 🎯 My goal is to become a highly skilled Software Engineer capable of designing and developing reliable, scalable, and impactful software systems.
 
-| Area | Tools |
-|:--|:--|
-| Mobile | Flutter, Dart, Firebase |
-| Frontend | React, JavaScript, TypeScript, Tailwind CSS |
-| Backend | Django (DRF), Node.js, Express, Laravel, PHP, Java |
-| Data | PostgreSQL, MySQL, MongoDB, Redis, Supabase, Oracle |
-| Infrastructure | Docker, Kubernetes, Linux (Ubuntu, openEuler), Nginx, Apache, Git, GitHub Actions |
-| Security | OAuth 2.0, JWT, OWASP Top 10, Wireshark, Nmap, Burp Suite, Metasploit |
+---
 
-## Security practice
+## 🛠️ Technical Skills
 
-- Authentication and access: OAuth 2.0 and OpenID Connect, JWT with refresh-token rotation, OTP flows, role-based access control.
-- Application: OWASP Top 10 mitigations, input validation, parameterised queries, secrets management and rotation, dependency audits.
-- Servers and networks: Linux hardening (iptables/UFW, key-only SSH, fail2ban), BIND9, ISC DHCP, TLS with HSTS and CSP on Apache and Nginx.
-- Offensive testing only in authorised or lab environments.
+### Programming Languages
+- JavaScript
+- TypeScript
+- Python
+- PHP
+- Java
+- Dart
+- SQL
 
-## Certifications and recognition
+### Frontend Development
+- React.js
+- HTML5
+- CSS3
+- Tailwind CSS
+- Responsive Web Design
 
-- Huawei ICT Competition Global Finals, Computing Track: represented Rwanda
-- HCIA-openEuler V2.0
-- GCI World (April 2026), Data Science, Matsuo-Iwasawa Laboratory, The University of Tokyo
-- Linux Foundation courses LFS250, LFS158 and LFS101 (Kubernetes and Linux)
-- Python and Django Bootcamp, 2026
-- AI certificate (Dec 2025), Data Analytics, EF SET English (Nov 2025)
-- Engaged with national leadership, including the CEO of Irembo and the Minister of Education, for ICT and innovation contributions
-- [All certificates](https://drive.google.com/drive/folders/124vboaVu6CC5B5eSFa6TwMHedDEfgran)
+### Backend Development
+- Node.js
+- Express.js
+- Django
+- Django REST Framework
+- Laravel
+- RESTful API Development
+- Authentication and Authorization
+- WebSockets
+
+### Mobile Application Development
+- Flutter
+- Dart
+- Firebase Integration
+- REST API Integration
+- Cross-platform Application Development
+
+### Databases
+- PostgreSQL
+- MySQL
+- Oracle Database
+- MongoDB
+- SQLite
+- Firebase
+- Redis
+
+### Cloud, Infrastructure & DevOps
+- Linux
+- Git & GitHub
+- Docker
+- Kubernetes
+- Cloud-Native Technologies
+- CI/CD fundamentals
+- openEuler
+- API and Microservices Architecture
+
+### Emerging Technologies
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Big Data Analytics
+- Cloud Computing
+- Cybersecurity
+
+---
+
+## 🌟 Featured Projects
+
+### 1. RemoteTeam – Remote Team Management Platform
+
+**Building better collaboration for distributed teams.**
+
+RemoteTeam is a remote team management and collaboration platform designed to help distributed teams organize their work, coordinate activities, manage projects, and collaborate effectively.
+
+The platform focuses on simplifying remote work through centralized team management, task coordination, communication, and progress tracking.
+
+**Key Features & Technologies:**
+- User authentication and role-based access control.
+- Team and user management.
+- Task and project management.
+- Real-time communication using WebSockets.
+- Administrative management capabilities.
+- Multilingual support for English and Kinyarwanda.
+- React, TypeScript, Django, Django REST Framework, and WebSockets.
+
+**Project Links:**
+- Live Platform: https://remote-teams-co.netlify.app
+- GitHub Repository: https://github.com/dieumerci-niyonkuru/remote-team-manager
+
+### 2. IMBONI X – Huawei ICT Competition Talent Outreach Initiative
+
+**ICT the Future.**
+
+IMBONI X is an initiative associated with Huawei ICT Competition 2026–2027, focused on promoting ICT talent development, encouraging student participation, and connecting aspiring technology professionals with opportunities to develop their technical skills.
+
+Through this initiative, I have participated in student engagement, competition awareness, registration support, and outreach activities within Rwanda's higher education community.
+
+**Key Activities:**
+- Promoting Huawei ICT Competition opportunities.
+- Supporting student registration and participation.
+- Engaging students in Computing Track activities.
+- Encouraging technology learning and skills development.
+- Supporting ICT talent development and academic collaboration.
+
+This experience reflects my commitment to technology education, community engagement, and empowering the next generation of ICT professionals.
+
+---
+
+## 🏆 Achievements & Recognition
+
+- **Huawei ICT Competition 2025–2026:** Second Prize at the Global Final in Shenzhen, China, representing Rwanda and Africa in the Computing Track.
+- **Huawei ICT Competition:** Participated in advanced Computing Track activities involving openEuler, openGauss, and Kunpeng technologies.
+- **GCI World:** Recognized as a Silver Ambassador.
+- **NCSA CyberHub:** Successfully passed the technical assessment and progressed to the Cisco Learn-A-Thon programme.
+- **KCNA:** Kubernetes and Cloud Native Associate certification.
+- **Huawei ICT Academy:** Completed HCIA-openEuler Train-the-Trainer training.
+
+---
+
+## 💼 Professional Experience & Practical Learning
+
+**Full-Stack Developer Intern – ITEC Ltd**
+
+*June 2026 – August 2026*
+
+Worked on practical software engineering projects, gaining experience in full-stack development, API integration, and application development.
+
+Selected projects:
+- ITEC Parking
+- EACC Website
+
+**Additional Professional Learning**
+- Practical cybersecurity learning through Irembo internship activities.
+- Full-stack development training through The Gym / Ojemba.
+- AI and Data Science learning through the Global Challenge Initiative.
+- Hands-on experience with cloud-native technologies and Linux environments.
+
+---
+
+## 📜 Certifications & Technical Training
+
+- Kubernetes and Cloud Native Associate (KCNA).
+- Huawei HCIA-openEuler Train-the-Trainer training.
+- Oracle Database Fundamentals.
+- Data Analytics training.
+- Cisco Networking Academy learning programmes.
+- Python and Django development training.
+- Full-Stack Software Development training.
+
+---
+
+## 📊 GitHub Overview
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dieumerci-niyonkuru&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dieumerci-niyonkuru&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=dieumerci-niyonkuru&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, technology enthusiasts, organizations, and people passionate about building innovative solutions.
+
+- **GitHub:** https://github.com/dieumerci-niyonkuru
+- **LinkedIn:** https://www.linkedin.com/in/dieu-merci-niyonkuru-7725b1363/
+
+### "Building solutions. Empowering innovation. Engineering the future."
+
+Thanks for visiting my GitHub profile! 🚀
